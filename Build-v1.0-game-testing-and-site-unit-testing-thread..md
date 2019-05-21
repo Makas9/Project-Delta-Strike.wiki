@@ -14,13 +14,13 @@ Here's all the bugs I have found in game testing:
 
           If you enter the inventory your equipped items will light up all the items with the same name.
 
-    Thompson has the shotgun range and rate of fire of a shotgun or 870.
+          Thompson has the shotgun range and rate of fire of a shotgun or 870.
 
-    You are able to complete a level after you've died.
+          You are able to complete a level after you've died.
 
-    You are able to die after completing a level. (Loads you into the same level.)
+          You are able to die after completing a level. (Loads you into the same level.)
 
-    I am unable to scroll down to choose level 5 in level select screen. (Touch screen controls???)
+          I am unable to scroll down to choose level 5 in level select screen. (Touch screen controls???)
 
 Here's all the balance changes I'd do:
 
