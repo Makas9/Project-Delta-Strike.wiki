@@ -2,7 +2,7 @@
 
 # Here we document our progress.
 ------------------------------------------
-[Trading site deployed here](mart13s.lt)
+[Trading site deployed here](http://mart13s.lt)
 
 [Game installer download link](https://raw.githubusercontent.com/Makas9/Project-Delta-Strike/master/app/Installer/Delta%20Thunder%20Struck%20Setup.exe)
 
