@@ -2,6 +2,8 @@
 
 # Here we document our progress.
 ------------------------------------------
+[Game installer download link](https://raw.githubusercontent.com/Makas9/Project-Delta-Strike/master/app/Installer/Delta%20Thunder%20Struck%20Setup.exe)
+
 [Website progress here](https://github.com/Makas9/Project-Delta-Strike/wiki/Website-progress.)
 
 [Game progress here](https://github.com/Makas9/Project-Delta-Strike/wiki/Game-progress)
